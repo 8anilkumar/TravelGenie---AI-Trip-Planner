@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "country": "Indonesia",
+    "destination": "Bali",
+    "city": "Denpasar",
+    "continent": "Asia",
+    "rating": 4.8,
+    "estimatedBudget": 1200,
+    "currency": "USD",
+    "bestSeason": "April - October",
+    "imageUrl": "indonesia",
+    "attractions": [
+      "Uluwatu Temple",
+      "Tanah Lot",
+      "Kuta Beach",
+      "Rice Terraces"
+    ]
+  },
+  {
+    "id": 2,
+    "country": "France",
+    "destination": "Paris",
+    "city": "Paris",
+    "continent": "Europe",
+    "rating": 4.9,
+    "estimatedBudget": 2500,
+    "currency": "USD",
+    "bestSeason": "April - June",
+    "imageUrl": "france",
+    "attractions": [
+      "Eiffel Tower",
+      "Louvre Museum",
+      "Notre Dame",
+      "Arc de Triomphe"
+    ]
+  },
+  {
+    "id": 3,
+    "country": "Japan",
+    "destination": "Tokyo",
+    "city": "Tokyo",
+    "continent": "Asia",
+    "rating": 4.8,
+    "estimatedBudget": 2200,
+    "currency": "USD",
+    "bestSeason": "March - May",
+    "imageUrl": "japan",
+    "attractions": [
+      "Shibuya Crossing",
+      "Tokyo Tower",
+      "Sensoji Temple",
+      "Akihabara"
+    ]
+  },
+  {
+    "id": 4,
+    "country": "UAE",
+    "destination": "Dubai",
+    "city": "Dubai",
+    "continent": "Asia",
+    "rating": 4.7,
+    "estimatedBudget": 1800,
+    "currency": "USD",
+    "bestSeason": "November - March",
+    "imageUrl": "uae",
+    "attractions": [
+      "Burj Khalifa",
+      "Dubai Mall",
+      "Palm Jumeirah",
+      "Dubai Marina"
+    ]
+  },
+  {
+    "id": 5,
+    "country": "India",
+    "destination": "Goa",
+    "city": "Panaji",
+    "continent": "Asia",
+    "rating": 4.6,
+    "estimatedBudget": 800,
+    "currency": "USD",
+    "bestSeason": "November - February",
+    "imageUrl": "india",
+    "attractions": [
+      "Baga Beach",
+      "Calangute Beach",
+      "Fort Aguada",
+      "Dudhsagar Falls"
+    ]
+  },
+  {
+    "id": 6,
+    "country": "Thailand",
+    "destination": "Phuket",
+    "city": "Phuket",
+    "continent": "Asia",
+    "rating": 4.7,
+    "estimatedBudget": 1100,
+    "currency": "USD",
+    "bestSeason": "November - April",
+    "imageUrl": "thailand",
+    "attractions": [
+      "Patong Beach",
+      "Big Buddha",
+      "Phi Phi Islands",
+      "Old Phuket Town"
+    ]
+  },
+  {
+    "id": 7,
+    "country": "Singapore",
+    "destination": "Singapore",
+    "city": "Singapore",
+    "continent": "Asia",
+    "rating": 4.8,
+    "estimatedBudget": 2000,
+    "currency": "USD",
+    "bestSeason": "February - April",
+    "imageUrl": "singapore",
+    "attractions": [
+      "Marina Bay Sands",
+      "Sentosa",
+      "Gardens by the Bay",
+      "Universal Studios"
+    ]
+  },
+  {
+    "id": 8,
+    "country": "Italy",
+    "destination": "Rome",
+    "city": "Rome",
+    "continent": "Europe",
+    "rating": 4.8,
+    "estimatedBudget": 2300,
+    "currency": "USD",
+    "bestSeason": "April - June",
+    "imageUrl": "italy",
+    "attractions": [
+      "Colosseum",
+      "Trevi Fountain",
+      "Pantheon",
+      "Vatican City"
+    ]
+  },
+  {
+    "id": 9,
+    "country": "USA",
+    "destination": "New York",
+    "city": "New York",
+    "continent": "North America",
+    "rating": 4.8,
+    "estimatedBudget": 2800,
+    "currency": "USD",
+    "bestSeason": "April - June",
+    "imageUrl": "usa",
+    "attractions": [
+      "Times Square",
+      "Central Park",
+      "Statue of Liberty",
+      "Brooklyn Bridge"
+    ]
+  },
+  {
+    "id": 10,
+    "country": "Australia",
+    "destination": "Sydney",
+    "city": "Sydney",
+    "continent": "Australia",
+    "rating": 4.7,
+    "estimatedBudget": 2600,
+    "currency": "USD",
+    "bestSeason": "September - November",
+    "imageUrl": "australia",
+    "attractions": [
+      "Sydney Opera House",
+      "Bondi Beach",
+      "Harbour Bridge",
+      "Taronga Zoo"
+    ]
+  }
+]
